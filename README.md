@@ -14,15 +14,17 @@ When two microscopy images look similar, how much should you trust the match? I 
 
 `Python` · `Computer vision` · `Vector search` · `Model evaluation`
 
+[Follow the retrieval workflow](https://github.com/Pranet20/AI-Based-Intelligent-Retrieval-of-Large-Scale-Scientific-Imaging-Data/blob/main/platform/tests/test_canonical_end_to_end.py) · [Check research validation runs](https://github.com/Pranet20/AI-Based-Intelligent-Retrieval-of-Large-Scale-Scientific-Imaging-Data/actions)
+
 ## Selected projects
 
-| Project | What I built |
-| --- | --- |
-| [MassMutual](https://github.com/Pranet20/Mass-Mutual) | A travel data pipeline and analytics application built with FastAPI, PostgreSQL and React. I tested automatic failover between two API replicas in CI. The Power BI report runs separately. |
-| [LearnAI](https://github.com/Pranet20/learn-ai) | A learning platform that turns quiz results into study recommendations, matches study partners and offers explanations through Gemini. |
-| [VyapaarAI](https://github.com/Pranet20/vyapaarai-ibm-aicte-ps29) | A multilingual assistant that helps street vendors account for spoilage when pricing goods, track stock and record sales. Built with IBM Granite and watsonx.ai. |
-| [OmniCost](https://github.com/Pranet20/omnicost) | A React and TypeScript prototype for exploring cloud costs, AI token usage and budget thresholds with simulated or imported data. |
-| [Voting DApp](https://github.com/Pranet20/voting-dapp) | A two-option poll for Algorand TestNet with Pera Wallet support, transaction checks and a results dashboard. Repeat votes count. |
+| Project | What I built | Verification |
+| --- | --- | --- |
+| [MassMutual](https://github.com/Pranet20/Mass-Mutual) | A travel data pipeline and analytics application built with FastAPI, PostgreSQL and React. I tested automatic failover between two API replicas in CI. The Power BI report runs separately. | [CI runs](https://github.com/Pranet20/Mass-Mutual/actions) |
+| [LearnAI](https://github.com/Pranet20/learn-ai) | A learning platform that turns quiz results into study recommendations, matches study partners and offers explanations when a Gemini API key is configured. | [CI runs](https://github.com/Pranet20/learn-ai/actions) |
+| [VyapaarAI](https://github.com/Pranet20/vyapaarai-ibm-aicte-ps29) | A multilingual assistant that helps street vendors account for spoilage when pricing goods, track stock and record sales. Uses IBM Granite through watsonx.ai, with a local simulator for demos. | [CI runs](https://github.com/Pranet20/vyapaarai-ibm-aicte-ps29/actions) |
+| [OmniCost](https://github.com/Pranet20/omnicost) | A React and TypeScript prototype for exploring cloud costs, AI token usage and budget thresholds with simulated or imported data. | [CI runs](https://github.com/Pranet20/omnicost/actions) |
+| [Voting DApp](https://github.com/Pranet20/voting-dapp) | A two-option poll for Algorand TestNet with Pera Wallet support, transaction checks and a results dashboard. Repeat votes count. | [CI runs](https://github.com/Pranet20/voting-dapp/actions) |
 
 [Algorand Crowdfunding](https://github.com/Pranet20/algorand-crowdfunding) is a separate PyTeal experiment in contribution accounting. It has no payout or refund path and is intended for local testing only.
 

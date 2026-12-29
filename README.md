@@ -1,34 +1,36 @@
-![Pranet Pallati — Full-Stack AI Engineer · Cloud & Backend Engineering](assets/banner.png)
+![Pranet Pallati • Software Engineer • Artificial Intelligence & Cloud Computing](assets/banner.png)
 
-**Cloud & backend engineering · Hyderabad, India · Open to software engineering internships**
+**Hyderabad, India** · B.Tech CSE, Class of 2028 · Open to software engineering internships
 
-[LinkedIn](https://www.linkedin.com/in/pranet-pallati/) · [Email me](mailto:pallatipranet@gmail.com) · [All repositories](https://github.com/Pranet20?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/pranet-pallati/) · [pallatipranet@gmail.com](mailto:pallatipranet@gmail.com) · [Repositories](https://github.com/Pranet20?tab=repositories)
 
-I build software that helps people make decisions from data. My projects range from finding similar microscopy images to helping street vendors price perishable goods. I built each project below independently, from the data model to the user interface.
+I build software that helps people make decisions from data. My work spans scientific image retrieval, travel analytics and AI tools for students and small businesses. I built each project below independently.
 
 ## Featured research
 
 ### [SCI-INTEL](https://github.com/Pranet20/AI-Based-Intelligent-Retrieval-of-Large-Scale-Scientific-Imaging-Data) · Scientific image retrieval
 
-How do you find similar microscopy images when some scans are blurry or incomplete? I built a retrieval system that compares visual features and evaluates image quality. My research explores when a match is reliable enough to show and when it warrants a closer look.
+When two microscopy images look similar, how much should you trust the match? I built a retrieval platform that uses visual embeddings and a FAISS index to find related images. Researchers can compare images side by side and inspect image quality and acquisition metadata alongside the similarity score.
 
-`Python` `Computer vision` `Feature extraction` `Model evaluation`
+`Python` · `Computer vision` · `Vector search` · `Model evaluation`
 
-## Selected builds
+## Selected projects
 
 | Project | What I built |
 | --- | --- |
-| [MassMutual](https://github.com/Pranet20/Mass-Mutual) | An airline data pipeline and travel analytics dashboard using FastAPI, PostgreSQL and React. The Power BI report runs separately. |
+| [MassMutual](https://github.com/Pranet20/Mass-Mutual) | A travel data pipeline and analytics application built with FastAPI, PostgreSQL and React. I tested automatic failover between two API replicas in CI. The Power BI report runs separately. |
 | [LearnAI](https://github.com/Pranet20/learn-ai) | A learning platform that turns quiz results into study recommendations, matches study partners and offers explanations through Gemini. |
 | [VyapaarAI](https://github.com/Pranet20/vyapaarai-ibm-aicte-ps29) | A multilingual assistant that helps street vendors account for spoilage when pricing goods, track stock and record sales. Built with IBM Granite and watsonx.ai. |
-| [OmniCost](https://github.com/Pranet20/omnicost) | A React and TypeScript prototype for exploring cloud costs, AI token usage and budget thresholds with simulated data. |
+| [OmniCost](https://github.com/Pranet20/omnicost) | A React and TypeScript prototype for exploring cloud costs, AI token usage and budget thresholds with simulated or imported data. |
 | [Voting DApp](https://github.com/Pranet20/voting-dapp) | A two-option poll for Algorand TestNet with Pera Wallet support, transaction checks and a results dashboard. Repeat votes count. |
 
-## Tools and techniques
+[Algorand Crowdfunding](https://github.com/Pranet20/algorand-crowdfunding) is a separate PyTeal experiment in contribution accounting. It has no payout or refund path and is intended for local testing only.
+
+## Engineering toolkit
 
 - **Frontend** · TypeScript, JavaScript, React, Next.js, Angular, Tailwind CSS
 - **Backend and data** · Java, Spring Boot, Python, FastAPI, SQL, PostgreSQL, MongoDB
-- **Cloud and delivery** · AWS, Docker, GitHub Actions, CI/CD
+- **Cloud and delivery** · AWS, Docker, GitHub Actions, CI/CD, Prometheus, Grafana
 - **Applied AI** · Prompt engineering, LLM integration, retrieval-augmented generation (RAG), agents and agentic workflows
 - **Search and vision** · Embeddings, vector search, semantic search, image similarity and model validation
 
